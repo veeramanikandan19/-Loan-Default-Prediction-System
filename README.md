@@ -76,7 +76,9 @@ o Interest rate distribution
 
 #-Dataset Source: Kaggle
 Dataset Link:
+
 https://www.kaggle.com/datasets/wordsforthewise/lending-club
+
 Dataset Name: Lending Club Loan Data
 
 ⚙️ Project Workflow
@@ -177,4 +179,5 @@ Insights:
 
 👨‍💻 Author
 Veeramanikandan.S
+
 Student Project – Loan Risk Analysis and Loan Amount Prediction using Python and Machine Learning.
